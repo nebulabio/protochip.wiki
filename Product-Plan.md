@@ -1,1 +1,32 @@
-adsf
+# Nebula Bio Protochip
+
+The Protochip is a portable, modular, open-source, blood-analysis system. Currently it is hosted on the [CheapStat](http://web.chem.ucsb.edu/~kwp/cheapstat/), which is a [potentiostat](https://en.wikipedia.org/wiki/Potentiostat) attached to a custom microcontroller and circuit board, but there are [[plans|2015 Deliverables]] to move to Arduino or other more modular hosts. CheapStats can be purchased at [IORodeo](http://www.iorodeo.com/content/cheapstat-open-source-potentiostat).
+
+To watch the development of the Protochip in real-time, stay tuned to this repo and our open [Trello board](https://trello.com/b/Tb4b74V5/protochip).
+
+## Overview
+
+The purpose of the Protochip is to supply [biohackers](https://en.wikipedia.org/wiki/Biohacking) and other researchers with a flexible, cheap, and---most imporantly---reliable tool for studying blood analytes. The Protochip is a *research tool*, and it only reports raw data. The system consists of 4 parts:
+
+1. The **biochip** consists of two pieces of plastic fused together with a small channel in the middle about 50 µm wide. Inside the channel we embed an antibody specific to whatever we want to test for. This is the basis for a microfluidic [ELISA](https://en.wikipedia.org/wiki/ELISA) test. Biochips can be configured for any ELISA test, but (as of now) each biochip can only perform one test at a time.
+1. The **potentiostat** is an electrical circuit embedded in a silicon wafer which is basically just three electrodes. It connects to the biochip and measures the change in current across the microfluidic channel. This technique is known as voltammetry.
+1. The **microcontroller** (<abbr title="microcontroller unit">mcu</abbr>) reads the signal from the potentiostat then converts and transmits the data to a computer via USB.
+1. The **driver** is a [software daemon](https://en.wikipedia.org/wiki/Daemon_(computing)) that reads the data from the mcu and reports it to the user in a variety of formats. The daemon is fully configurable and scriptable by the user, or can be controlled by a GUI. 
+
+Currently the potentiostat and mcu are combined in the CheapStat. Each test requires less than a drop of blood produced by a standard finger prick. The entire system is designed to be modular, so it is not hard to imagine daisy-chaining Protochips together, perhaps in a cluster of [Raspberry Pis](http://likemagicappears.com/projects/raspberry-pi-cluster/), in order to emulate Theranos' infrastructure.
+
+## Current Status
+
+The prototype has been fully built and is in the full function test stage of our testing plan. Fabrication of hardware has been worked out. Software and hardware have been assembled and tested together and independently. Biological molecules in different concentrations have been detected and analyzed. The final stage which is blood testing is scheduled to begin this week.
+
+## Fabrication
+
+The Protochip is currently manufactured in-house. We've built some custom manufacturing tools to make the biochips. Instructions on how to make your own manufacturing tools are forthcoming. For now, to order a Protochip, email one of the members of this repo.
+
+Our hotpress is outfitted with a pressure guage and a digital thermometer which allow for consistent chips to be made in 1 minute. The current press is designed for one chip at a time but can easily be exchanged into a larger rig to make multiple chips. The press is simple, but throroughly tested and provides consistent results.
+
+## Monetization
+
+It is our intention to make the Protochip into a self-funding business. We follow the trail of other open-source hardware companies such as Raspberry Pi and Arduino.
+
+Alpha testing of the protochip was financed out-of-pocket. For the beta testers, each chip costs about $10. As we expand, cost-per-chip will go down, until we arrive at an expected cost of $0.70 per chip.
