@@ -6,11 +6,11 @@ To watch the development of the Protochip in real-time, stay tuned to this repo 
 
 ### Overview
 
-The purpose of the Protochip is to supply [biohackers](https://en.wikipedia.org/wiki/Biohacking) and other researchers with a flexible, cheap, and---most imporantly---reliable tool for studying blood analytes. The Protochip is a *research tool*, and it only reports raw data. The system consists of 4 parts:
+The purpose of the Protochip is to supply [biohackers](https://en.wikipedia.org/wiki/Biohacking) and other researchers with a flexible, cheap, and---most imporantly---reliable tool for studying blood analytes. The Protochip is a *research tool*, and it only reports raw data. The system is composed of 4 parts:
 
 1. The **biochip** consists of two pieces of plastic fused together with a small channel in the middle about 50 µm wide. Inside the channel we embed an antibody specific to whatever we want to test for. This is the basis for a microfluidic [ELISA](https://en.wikipedia.org/wiki/ELISA) test. Biochips can be configured for any ELISA test, but (as of now) each biochip can only perform one test at a time.
 1. The **potentiostat** is an electrical circuit embedded in a silicon wafer which is basically just three electrodes. It connects to the biochip and measures the change in current across the microfluidic channel. Once the blood is introduced to the biochip's microchannel, the antibody will react with the analyte and cause a change in electrical current. This technique (rather standard in electrochemistry) is known as voltammetry. The relative change in current can tell us not only if a specific analyte is present, but also the concentration of said analyte. 
-1. The **microcontroller** (<abbr title="microcontroller unit">mcu</abbr>) reads the signal from the potentiostat then converts and transmits the data to a computer via USB. 
+1. The **microcontroller** (<abbr title="microcontroller unit">mcu</abbr>) reads the signal from the potentiostat then converts and transmits the data to a computer via USB.
 1. The **driver** is a [software daemon](https://en.wikipedia.org/wiki/Daemon_(computing)) that reads the data from the mcu and reports it to the user in a variety of formats. The daemon is fully configurable and scriptable by the user, or can be controlled by a GUI. 
 
 Currently the potentiostat and mcu are combined in the CheapStat. Each test requires less than a drop of blood produced by a standard finger prick. The entire system is designed to be modular, so it is not hard to imagine daisy-chaining Protochips together, perhaps in a cluster of [Raspberry Pis](http://likemagicappears.com/projects/raspberry-pi-cluster/), in order to emulate Theranos' infrastructure.
