@@ -17,7 +17,7 @@ Currently the potentiostat and mcu are combined in the CheapStat. Each test requ
 
 ### Current Status
 
-The prototype has been fully built and is in the full function test stage of our testing plan. Fabrication of hardware has been worked out. Software and hardware have been assembled and tested together and independently. Biological molecules in different concentrations have been detected and analyzed. The final stage which is blood testing is scheduled to begin this week.
+The prototype has been fully built and is in the full function test stage of our testing plan. Fabrication of hardware has been worked out. Software and hardware have been assembled and tested together and independently. Biological molecules in different concentrations have been detected and analyzed. The final stage which is blood testing is scheduled to begin this week (05/10).
 
 ### Fabrication
 
@@ -29,7 +29,15 @@ Our hotpress is outfitted with a pressure guage and a digital thermometer which 
 
 It is our intention to make the Protochip into a self-funding business. We follow the trail of other open-source hardware companies such as Raspberry Pi and Arduino.
 
-Alpha testing of the protochip was financed out-of-pocket. For the beta testers, each chip costs about $10. As we expand, cost-per-chip will go down, until we arrive at an expected cost of $0.70 per chip.
+Alpha testing of the protochip was financed out-of-pocket (see `finances.dat` in the root of the repo). For the beta testers, each chip costs about $10. As we expand, cost-per-chip will go down, until we arrive at an expected cost of $0.70 per chip.
+
+### Marketing
+
+We implement a constraint-based marketing strategy. Each marketing-related project or operation must follow the contraints below:
+
+* No money is allowed to be spent on traditional advertising channels. This includes but is not limited to TV, billboards, magazine ads, brochures, t-shirts and other "swag". However stickers are allowed. We like stickers.
+* All press releases and blog posts must be written first by an engineer, second by a designer, and may be proofread by a liberal arts major. Marketing and business people are not allowed to write press releases or blog posts.
+* (To be continued...)
 
 ## 2015 Deliverables Timeline
 
