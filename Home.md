@@ -25,6 +25,12 @@ The Protochip is currently manufactured in-house. We've built some custom manufa
 
 Our hotpress is outfitted with a pressure guage and a digital thermometer which allow for consistent chips to be made in 1 minute. The current press is designed for one chip at a time but can easily be exchanged into a larger rig to make multiple chips. The press is simple, but throroughly tested and provides consistent results.
 
+### Financing
+
+We recently started a rolling crowdfunding project organized on [Trello](https://trello.com/b/gCgwyP7Y/protochip-funding). Details are on that Trello board, but basically each card under "Needs Funding" is available for sponsorship. Just add a comment on the Trello card or contact one of the project members if you want to sponsor or fund a card.
+
+All expenses are tracked in `finances.dat` in the repo root and calculated with [ledger](http://ledger-cli.org)
+
 ### Monetization
 
 It is our intention to make the Protochip into a self-funding business. We follow the trail of other open-source hardware companies such as Raspberry Pi and Arduino.
@@ -37,6 +43,7 @@ We implement a constraint-based marketing strategy. Each marketing-related proje
 
 * No money is allowed to be spent on traditional advertising channels. This includes but is not limited to TV, billboards, magazine ads, brochures, t-shirts and other "swag". However stickers are allowed. We like stickers.
 * All press releases and blog posts must be written first by an engineer, second by a designer, and may be proofread by a liberal arts major. Marketing and business people are not allowed to write press releases or blog posts.
+* No anonymous stock photos or models are allowed in the marketing materials---photos must be taken by project members or customers.
 * (To be continued...)
 
 ## 2015 Deliverables Timeline
@@ -64,4 +71,10 @@ We implement a constraint-based marketing strategy. Each marketing-related proje
 |07/13 | Community site for beta test completed |
 |07/27 | Feedback from beta test gathered |
 |07/24 | Schedule showing for AHS 2016 and begin next planning phase |
+
+## Contact
+
+* Ben Sima
+   * bensima at gmail dot com
+   * [Telegram @bensima](https://telegram.me/bensima)
 
