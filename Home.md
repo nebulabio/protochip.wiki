@@ -2,7 +2,7 @@
 
 The Protochip is a portable, modular, open-source, blood-analysis system. Currently it is hosted on the [CheapStat](http://web.chem.ucsb.edu/~kwp/cheapstat/), which is a [potentiostat](https://en.wikipedia.org/wiki/Potentiostat) attached to a custom microcontroller and circuit board, but there are [plans](#2015-deliverables-timeline) to move to Arduino or other more modular hosts. CheapStats can be purchased at [IORodeo](http://www.iorodeo.com/content/cheapstat-open-source-potentiostat).
 
-To watch the development of the Protochip in real-time, stay tuned to this repo and our open [Trello board](https://trello.com/b/Tb4b74V5/protochip).
+To watch the development of the Protochip in real-time, stay tuned to this repo and our Trello boards: [Development](https://trello.com/b/Tb4b74V5/protochip), [Funding](https://trello.com/b/gCgwyP7Y/protochip-funding).
 
 ### Overview
 
