@@ -6,7 +6,7 @@ To watch the development of the Protochip in real-time, stay tuned to this repo 
 
 ### Overview
 
-The purpose of the Protochip is to supply [biohackers](https://en.wikipedia.org/wiki/Biohacking) and other researchers with a flexible, cheap, and---most imporantly---reliable tool for studying blood analytes. The Protochip is a *research tool*, and it only reports raw data. The system is composed of 4 parts:
+The purpose of the Protochip is to supply [biohackers](https://en.wikipedia.org/wiki/Biohacking), athletes, the [quantified self community](http://quantifiedself.com/about/), academic researchers, and anyone interested in their health with a flexible, cheap, and---most imporantly---reliable tool for studying blood analytes. You can think of it as a replacement for the typical blood panels you get at a doctor's office, except you have full control over the data, and you can do it at home with just a finger prick and a computer. The hardware and software are also both portable and open source. The Protochip is a *research tool*, and it only reports raw data. The system is composed of 4 parts:
 
 1. The **biochip** consists of two pieces of plastic fused together with a small channel in the middle about 50 µm wide. Inside the channel we embed an antibody specific to whatever we want to test for. This is the basis for a microfluidic [ELISA](https://en.wikipedia.org/wiki/ELISA) test. Biochips can be configured for any ELISA test, but (as of now) each biochip can only perform one test at a time.
 1. The **potentiostat** is an electrical circuit embedded in a silicon wafer which is basically just three electrodes. It connects to the biochip and measures the change in current across the microfluidic channel. Once the blood is introduced to the biochip's microchannel, the antibody will react with the analyte and cause a change in electrical current. This technique (rather standard in electrochemistry) is known as voltammetry. The relative change in current can tell us not only if a specific analyte is present, but also the concentration of said analyte. 
@@ -44,7 +44,14 @@ We implement a constraint-based marketing strategy. Each marketing-related proje
 * No money is allowed to be spent on traditional advertising channels. This includes but is not limited to TV, billboards, magazine ads, brochures, t-shirts and other "swag". However stickers are allowed. We like stickers.
 * All press releases and blog posts must be written first by an engineer, second by a designer, and may be proofread by a liberal arts major. Marketing and business people are not allowed to write press releases or blog posts.
 * No anonymous stock photos or models are allowed in the marketing materials---photos must be taken by project members or customers.
-* (To be continued...)
+* The following words or phrases, or any form of these words, are not allowed in any marketing or business materials:
+   * "Innovation"
+   * "Revolutionary"
+   * "high growth"
+   * "venture capital"
+
+Other than the above, anything goes!
+   
 
 ## 2015 Deliverables Timeline
 
