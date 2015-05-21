@@ -2,7 +2,7 @@
 
 The Protochip is a portable, modular, open-source, blood-analysis system. Currently it is hosted on the [CheapStat](http://web.chem.ucsb.edu/~kwp/cheapstat/), which is a [potentiostat](https://en.wikipedia.org/wiki/Potentiostat) attached to a custom microcontroller and circuit board, but there are [plans](#2015-deliverables-timeline) to move to Arduino or other more modular hosts. CheapStats can be purchased at [IORodeo](http://www.iorodeo.com/content/cheapstat-open-source-potentiostat).
 
-To watch the development of the Protochip in real-time, stay tuned to this repo and our Trello boards: [Development](https://trello.com/b/Tb4b74V5/protochip), [Funding](https://trello.com/b/gCgwyP7Y/protochip-funding).
+To watch the development of the Protochip in real-time, stay tuned to this repo and our [Trello board](https://trello.com/b/Tb4b74V5/protochip).
 
 ### Overview
 
@@ -27,7 +27,7 @@ Our hotpress is outfitted with a pressure guage and a digital thermometer which 
 
 ### Financing
 
-We recently started a rolling crowdfunding project organized on [Trello](https://trello.com/b/gCgwyP7Y/protochip-funding). Details are on that Trello board, but basically each card under "Needs Funding" is available for sponsorship. Just add a comment on the Trello card or contact one of the project members if you want to sponsor or fund a card.
+We recently started a rolling crowdfunding project organized on [Trello](https://trello.com/b/Tb4b74V5/protochip). Details are on that Trello board, but basically each card under "Needs Funding" is available for sponsorship. Just add a comment on the Trello card or contact one of the project members if you want to sponsor or fund a card.
 
 All expenses are tracked in `finances.dat` in the repo root and calculated with [ledger](http://ledger-cli.org)
 
