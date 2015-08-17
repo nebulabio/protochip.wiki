@@ -17,7 +17,14 @@ Currently the potentiostat and mcu are combined in the CheapStat. Each test requ
 
 ### Current Status
 
-The prototype has been fully built and is in the full function test stage of our testing plan. Fabrication of hardware has been worked out. Software and hardware have been assembled and tested together and independently. Biological molecules in different concentrations have been detected and analyzed. The final stage which is blood testing is scheduled to begin this week (05/10).
+1. Hardware
+    - In biochip fabrication the mold made from thick sheet metal bent and is producing uneven pressure distribution. An entire redesign of the Protochip Manufacturing System is recommended. The major goals for this redesign would be to produce a thicker channel mold which does not create waste wire. Another goal would be to create guide rails to assure even pressure distribution. the card for this project can be found on the trello board.
+    - All Elisa assays have been performed in 96 well plates due to problems with the mold mentioned above.
+    - First cheapstat ordered from IO rodeo did not function properly. The cheapstat ordered from Aaron Rowe is being used temporarily as we work toward a solution with IO rodeo.
+2. Wetware
+    - The Elisa assay has only been tested using colormetric methods. The only difference in materials to turn the assays into electrochemical methods is to change the end substrate from PNPP top PAPP. Details can be found on trello, and in Wetware Results folders.
+3. Software
+    - The driver has been written and tested with the bad board. It needs to be retested with the good one.
 
 ### Fabrication
 
@@ -39,7 +46,7 @@ Alpha testing of the protochip was financed out-of-pocket (see `finances.dat` in
 
 ### Marketing
 
-We implement a constraint-based marketing strategy. Each marketing-related project or operation must follow the contraints below:
+We implement a constraint-based marketing strategy. Each marketing-related project or operation must follow the constraints below:
 
 * No money is allowed to be spent on traditional advertising channels. This includes but is not limited to TV, billboards, magazine ads, brochures, t-shirts and other "swag". However stickers are allowed. We like stickers.
 * All press releases and blog posts must be written first by an engineer, second by a designer, and may be proofread by a liberal arts major. Marketing and business people are not allowed to write press releases or blog posts.
@@ -53,35 +60,24 @@ We implement a constraint-based marketing strategy. Each marketing-related proje
 Other than the above, anything goes!
    
 
-## 2015 Deliverables Timeline
-
-### Product Development
-
-| Date | Description |
-|------|-------------|
-|05/18 | Prove cortisol detection|
-|06/01 | Customer Online Demos/MVP Analysis|
-|06/15 | Fully Implement cortisol Detection in Protochip |
-|06/19 | MVP Complete using demo data |
-|07/13 | Beta test begins |
-|07/27 | Hardware design iteration based on feedback from beta |
-|08/10 | Hardware design iteration complete |
-|08/24 | Software UI design iteration |
-
-### Business Developent
-
-| Date | Description |
-|------|-------------|
-|06/01 | Pricing research completed |
-|06/15 | Marketing website and video completed |
-|06/29 | White paper submitted to PLOS One |
-|07/13 | Community site for beta test completed |
-|07/27 | Feedback from beta test gathered |
-|07/24 | Schedule showing for AHS 2016 and begin next planning phase |
+## Next Steps
+ 1. Hardware
+    - An entire redesign of the Protochip Manufacturing System is recommended. The major goals for this redesign would be to produce a thicker channel mold which does not create waste wire. Another goal would be to create guide rails to assure even pressure distribution. The card for this project can be found on the trello board.
+    - A redesign of the cheapstat in to an arduino shield is a priority. 
+ 2. Wetware
+    - Electrochemical methods need to be tested using the substrate PAPP.
+    - A standard curve needs to be produced, and the reproducibility of the standard curve needs to be determined.
+    - Incubation steps need to be optimized.
+ 3.  Software
+    - Driver needs to be retested using a functioning cheapstat.
+    - After the redesign of the board an arduino library for the new board needs to be written.
+    
 
 ## Contact
 
 * Ben Sima
    * bensima at gmail dot com
    * [Telegram @bensima](https://telegram.me/bensima)
+* Andres Ulloa
+   * AndresdUlloa at gmail dot com
 
