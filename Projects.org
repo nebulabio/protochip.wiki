@@ -6,27 +6,31 @@ and development. In no particular order:
 | service name   | provider      | namespace            | nixos? | crucial? | date needed |
 |----------------+---------------+----------------------+--------+----------+-------------|
 | vpn service    | [[https://openvpn.net/][openvpn]]       | vpn.nebula.bio       | x      | x        | now         |
-| file server    | [[https://www.getsync.com][btsync]]        | ??                   | x      | x        | whenever    |
+| file server    | [[https://www.getsync.com][btsync]]        | ??                   | x      | o        | tbd         |
 | private shell  | shell         | people.nebula.bio    | x      | x        | now         |
 | web server     | jvm           | web.nebula.bio       | o      | x        | done        |
-| git server     | github        | github.com/nebulabio | x      | o        | tbd         |
-| build server   | [[http://nixos.org/hydra/][hydra]]         | build.nebula.bio     | x      | x        | ~2016       |
-| rss reader     | [[https://tt-rss.org/gitlab/fox/tt-rss/wikis/home][tiny tiny rss]] | reader.nebula.bio    | o      | x        | now         |
-| chat service   | [[http://www.mattermost.org/][mattermost]]    | chat.nebula.bio      | o      | o (yet)  | tbd         |
-| email service  | [[http://www.iredmail.org/][iredmail]]      | mail.nebula.bio      | o      | o (yet)  | tbd         |
-| article reader | [[https://www.wallabag.org/][wallabag]]      | paper.nebula.bio     | o      | o        | whenever    |
+| git server     | github        | github.com/nebulabio | x      | x        | done        |
+| build server   | [[http://nixos.org/hydra/][hydra]]         | build.nebula.bio     | x      | x        | 2016Q1      |
+| rss reader     | [[https://tt-rss.org/gitlab/fox/tt-rss/wikis/home][tiny tiny rss]] | reader.nebula.bio    | o      | o        | now         |
+| chat service   | [[http://www.mattermost.org/][mattermost]]    | chat.nebula.bio      | o      | o (yet)  | 2016Q4      |
+| email service  | [[http://www.iredmail.org/][iredmail]]      | mail.nebula.bio      | o      | o (yet)  | 2016Q4      |
+| article reader | [[https://www.wallabag.org/][wallabag]]      | paper.nebula.bio     | o      | o        | tbd         |
+| wiki server    | [[https://www.mediawiki.org/][Mediawiki]]     | wiki.nebula.bio      | o      | o        | tbd         |
 
 x = yes, o = no
 
-I'll describe the ones that are marked crucial.
+"Crucial" simply means that it would improve our daily engineering
+work. I'll further explain some of the projects:
 
 * vpn service
 
   The internet is not a very secure system. When working in an open
   network (for example, at a coffee shop) or when travelling
   internationally, it is beneficial to have a dedicated, secure
-  network to connect to. This is easy and cheap enough to provide with
-  openvpn.
+  network to connect to, regardless of whether you are doing sensitive
+  work or just browsing facebook. A secure network is easy and cheap
+  enough to provide with openvpn, it's worth the few bucks a month for
+  a server.
 
 * file server
 
@@ -38,7 +42,7 @@ I'll describe the ones that are marked crucial.
 - binaries, etc
 
   These could in theory be managed with Git LFS, but ultimately they
-  are not /source code/ and don't need to be under version
+  are not source code and don't need to be under version
   control. But we still want to share files. FTP, S3, and OwnCloud are
   nice, but btsync will keep our files available on demand while also
   keeping a central repository.
@@ -59,7 +63,10 @@ I'll describe the ones that are marked crucial.
 - lisp (sbcl or something)
 - webserver (for =people.nebula.bio/~username= websites)
   
-  Access would be restricted to core nebula.bio contributors.
+  Access would be restricted to core nebula.bio contributors. Inspired
+  by [[http://people.mozilla.org][people.mozilla.org]]. Another possibility is [[http://urbit.org][urbit]], which would
+  effectively replace about 1/3 of the services here, but its also a
+  lot to buy into.
 
 * web server
 
@@ -70,8 +77,19 @@ I'll describe the ones that are marked crucial.
 
   For continuous testing of all our products. Hydra seems like the
   best custom choice, although we might go with Travis or CircleCI in
-  the interim.
+  the interim. Any deployment to any branch (or at least master)
+  should be tested; this goes for all of our projects, not just web
+  services. The protochip and gluco should be thoroughly tested as
+  well.
 
-* rss reader
+* rss reader & article reader
 
-  Simply for staying on top of the news.
+  Simply for staying on top of the news. The selected services might
+  be single-user-only, however. I'm not sure.
+
+* wiki server
+
+  Currently we just use github wikis, which I think are okay good
+  enough. If we ever have so much content that we need a bigger wiki,
+  we could move to mediawiki, or just have a static-content git repo
+  or something like that.
