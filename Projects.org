@@ -1,0 +1,79 @@
+#+title: Projects
+#+author: Ben Sima <bensima@gmail.com>
+
+There are a few small infrastructure projects to be worked on over the
+next few months. These are services that would help with collaboration
+and development. In no particular order:
+
+| service name   | provider      | namespace            | nixos? | crucial? | date needed |
+|----------------+---------------+----------------------+--------+----------+-------------|
+| vpn service    | [[https://openvpn.net/][openvpn]]       | vpn.nebula.bio       | x      | x        | now         |
+| file server    | [[https://www.getsync.com][btsync]]        | ??                   | x      | x        | whenever    |
+| private shell  | shell         | people.nebula.bio    | x      | x        | now         |
+| web server     | jvm           | web.nebula.bio       | o      | x        | done        |
+| git server     | github        | github.com/nebulabio | x      | o        | tbd         |
+| build server   | [[http://nixos.org/hydra/][hydra]]         | build.nebula.bio     | x      | x        | ~2016       |
+| rss reader     | [[https://tt-rss.org/gitlab/fox/tt-rss/wikis/home][tiny tiny rss]] | reader.nebula.bio    | o      | x        | now         |
+| chat service   | [[http://www.mattermost.org/][mattermost]]    | chat.nebula.bio      | o      | o (yet)  | tbd         |
+| email service  | [[http://www.iredmail.org/][iredmail]]      | mail.nebula.bio      | o      | o (yet)  | tbd         |
+| article reader | [[https://www.wallabag.org/][wallabag]]      | paper.nebula.bio     | o      | o        | whenever    |
+
+x = yes, o = no
+
+I'll describe the ones that are marked crucial.
+
+* vpn service
+
+  The internet is not a very secure system. When working in an open
+  network (for example, at a coffee shop) or when travelling
+  internationally, it is beneficial to have a dedicated, secure
+  network to connect to. This is easy and cheap enough to provide with
+  openvpn.
+
+* file server
+
+  Some files are too large for git, or they are just not supposed to
+  be stored in git. Examples of these files are:
+
+- research papers, pdfs
+- multimedia (images, videos, audio)
+- binaries, etc
+
+  These could in theory be managed with Git LFS, but ultimately they
+  are not /source code/ and don't need to be under version
+  control. But we still want to share files. FTP, S3, and OwnCloud are
+  nice, but btsync will keep our files available on demand while also
+  keeping a central repository.
+
+  This server should have a decent amount of space on it, maybe even
+  have elastic storage or something.
+
+* private shell
+
+  It would be nice to have a dedicated place to shell into. This will
+  simply be a NixOS install with some predefined apps included, such
+  as:
+
+- tmux
+- emacs & vim (or spacemacs)
+- telegram-cli
+- mutt
+- lisp (sbcl or something)
+- webserver (for =people.nebula.bio/~username= websites)
+  
+  Access would be restricted to core nebula.bio contributors.
+
+* web server
+
+  For the website infrastructure, currently deployed via Heroku on
+  [[www.nebula.bio][www.nebula.bio]].
+
+* build server
+
+  For continuous testing of all our products. Hydra seems like the
+  best custom choice, although we might go with Travis or CircleCI in
+  the interim.
+
+* rss reader
+
+  Simply for staying on top of the news.
