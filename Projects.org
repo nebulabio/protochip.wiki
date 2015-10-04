@@ -20,7 +20,12 @@ and development. In no particular order:
 x = yes, o = no
 
 "Crucial" simply means that it would improve our daily engineering
-work. I'll further explain some of the projects:
+work. Each service will first be defined with NixOS or Docker
+containers and tested in a VM. Then, once things are in a basic
+working state, I'll create an "infrastructure" repo, or something like
+that, and keep all the Nix/Docker stuff in there.
+
+I'll further explain some of the projects:
 
 * vpn service
 
@@ -37,9 +42,9 @@ work. I'll further explain some of the projects:
   Some files are too large for git, or they are just not supposed to
   be stored in git. Examples of these files are:
 
-- research papers, pdfs
-- multimedia (images, videos, audio)
-- binaries, etc
+  - research papers, pdfs
+  - multimedia (images, videos, audio)
+  - binaries, etc
 
   These could in theory be managed with Git LFS, but ultimately they
   are not source code and don't need to be under version
@@ -56,12 +61,12 @@ work. I'll further explain some of the projects:
   simply be a NixOS install with some predefined apps included, such
   as:
 
-- tmux
-- emacs & vim (or spacemacs)
-- telegram-cli
-- mutt
-- lisp (sbcl or something)
-- webserver (for =people.nebula.bio/~username= websites)
+  - tmux
+  - emacs & vim (or spacemacs)
+  - telegram-cli
+  - mutt
+  - lisp (sbcl or something)
+  - webserver (for =people.nebula.bio/~username= websites)
   
   Access would be restricted to core nebula.bio contributors. Inspired
   by [[http://people.mozilla.org][people.mozilla.org]]. Another possibility is [[http://urbit.org][urbit]], which would
